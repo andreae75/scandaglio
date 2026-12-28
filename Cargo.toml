@@ -1,0 +1,16 @@
+[package]
+name = "scandaglio"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Scandaglio: quali cartelle occupano più spazio su un disco (GTK4, Rustbox)"
+
+[dependencies]
+rustbox = { git = "https://github.com/andreae75/rustbox" }
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_12"] }
+
+[dev-dependencies]
+
+[profile.release]
+lto = "thin"
+strip = true

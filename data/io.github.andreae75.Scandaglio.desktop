@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Scandaglio
+Comment=Quali cartelle occupano più spazio
+Comment[en]=Which folders take up the most space
+Comment[de]=Welche Ordner am meisten Platz belegen
+Comment[es]=Qué carpetas ocupan más espacio
+Comment[fr]=Quels dossiers occupent le plus de place
+Comment[pt]=Que pastas ocupam mais espaço
+Exec=scandaglio %F
+Icon=io.github.andreae75.Scandaglio
+Terminal=false
+Categories=Utility;Filesystem;
+Keywords=disco;spazio;disk;usage;space;
+StartupNotify=true
